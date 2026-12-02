@@ -1,0 +1,8 @@
+
+
+{"haul":{"name1":{"performance":12,"m.plundered_chests":[7,3,3]},"name2":{"performance":11,"m.plundered_chests":[5,2,0]},"name3":{"performance":11,"m.plundered_chests":[3,3,0]},"name4":{"performance":11,"m.plundered_chests":[6,0,0]},"name5":{"performance":11,"m.plundered_chests":[4,2,0]},"name6":{"performance":11,"m.plundered_chests":[6,0,0]},"name7":{"performance":10,"m.plundered_chests":[3,1,1]},"name8":{"performance":10,"m.plundered_chests":[4,1,0]},"name9":{"performance":10,"m.plundered_chests":[3,1,1]},"name10":{"performance":10,"m.plundered_chests":[4,1,0]},"name11":{"performance":10,"m.plundered_chests":[3,2,0]},"name12":{"performance":9,"m.plundered_chests":[3,0,1]}}}
+
+
+
+{"carpentry":{"name1":{"performance":12,"m.vampirate_patches":[0,0,11]},"name2":{"performance":12,"m.vampirate_patches":[0,4,7]},"name3":{"performance":11,"m.vampirate_patches":[0,3,5]},"name4":{"performance":11,"m.vampirate_patches":[0,3,5]},"name5":{"performance":8,"m.vampirate_patches":[1,2,2]}},"haul":{"name6":{"performance":12,"m.plundered_chests":[5,3,4]},"name7":{"performance":10,"m.plundered_chests":[4,0,1]},"name8":{"performance":10,"m.plundered_chests":[1,3,1]},"name9":{"performance":10,"m.plundered_chests":[3,1,1]},"name10":{"performance":10,"m.plundered_chests":[4,1,0]},"name11":{"performance":10,"m.plundered_chests":[1,3,1]},"name12":{"performance":10,"m.plundered_chests":[1,3,1]}}}
+
