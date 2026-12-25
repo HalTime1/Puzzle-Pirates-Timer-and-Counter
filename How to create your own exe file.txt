@@ -4,6 +4,6 @@ To create your own .exe you also need pyinstaller.
 
 Use this line to create the .exe
 
-pyinstaller --onefile --noconsole --name "PP Timer and Counter 1.4.2" --icon "EOmask.ico" "PP Timer and Counter.py"
+pyinstaller --onefile --noconsole --name "PP Timer and Counter 1.4.4" --icon "EOmask.ico" "PP Timer and Counter.py"
 
 
